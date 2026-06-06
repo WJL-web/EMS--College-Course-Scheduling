@@ -1,0 +1,13 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "vue-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "cwd": "E:\\Learning\\IDEA\\XTU\\NEWEMSCCS\\vue",
+      "port": 5173,
+      "isNode": true
+    }
+  ]
+}

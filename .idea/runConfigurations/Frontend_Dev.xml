@@ -1,0 +1,17 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Frontend Dev" type="js.build_tools.npm">
+    <package-json value="$PROJECT_DIR$/vue/package.json" />
+    <command value="run" />
+    <scripts>
+      <script value="dev" />
+    </scripts>
+    <node-interpreter value="project" />
+    <envs />
+    <method v="2">
+      <option name="NPM before-run task" enabled="true">
+        <package-json value="$PROJECT_DIR$/vue/package.json" />
+        <command value="install" />
+      </option>
+    </method>
+  </configuration>
+</component>
