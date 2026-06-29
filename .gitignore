@@ -1,0 +1,4 @@
+/springboot/target/
+/vue/dist/
+/vue/node_modules/
+*.log
